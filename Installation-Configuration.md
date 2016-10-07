@@ -39,12 +39,15 @@ pip install robotframework-selenium2Library
 ____________________________________________________________
 
 Install and Configure your IDE 
-Many IDEs can be used with Robot Framework. PyCharm and IntelliJ appear to have some of the most robust support.  These instructions detail the steps to configure PyCharm, but most will be applicable to IntelliJ. Note: If you use IntelliJ, you must also install the Python plugin. 
+
+Many IDEs can be used with Robot Framework. PyCharm and IntelliJ appear to have some of the more robust support.  These instructions detail the steps to configure PyCharm, but most will be applicable to IntelliJ. Note: If you use IntelliJ, you must also install the Python plugin. 
 
 Install PyCharm
+
 1.	Download PyCharm Community Edition from: https://www.jetbrains.com/pycharm/
 2.	Follow the PyCharm installation instructions
-3.	Install IntelliBot plugin for IDE Preferences->Plugins->Browse Repositories….Search for Intellibot and click install. 
+3.	Install IntelliBot plugin for IDE Preferences->Plugins->Browse Repositories….
+Search for Intellibot and click install. 
 4.	Follow the instructions at: https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter
 5.	Follow the instructions at: https://github.com/millennialmedia/intellibot/wiki/Development-Setup
  
@@ -52,6 +55,7 @@ Install PyCharm
 ____________________________________________________________
 
 Install ChromeDriver - Windows
+
 1.	Download ChromeDriver from:  http://chromedriver.storage.googleapis.com/index.html
 2.	Extract chromedriver to a known location (I recommend creating a WebDrivers directory on your machine and store it there)  
 3.	Add the WebDrivers directory from step to your PATH environment variable. (see Add Python to system path for instructions  

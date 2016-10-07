@@ -50,6 +50,7 @@ Install PyCharm
 Search for Intellibot and click install. 
 4.	Follow the instructions at: https://github.com/millennialmedia/intellibot/wiki/Python-Interpreter
 5.	Follow the instructions at: https://github.com/millennialmedia/intellibot/wiki/Development-Setup
+NOTE: Step 5 should be followed once you have a project open. PyCharm references this as Project Interpreter in the preferences
  
 
 ____________________________________________________________
